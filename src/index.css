@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-ivory: #FAF8F4;
+  --color-ivory-deep: #F3EFE7;
+  --color-beige: #EAE3D7;
+  --color-beige-border: #D9CEBC;
+  --color-charcoal: #1C1B19;
+  --color-charcoal-soft: #2E2C28;
+  --color-charcoal-muted: #5C5851;
+  --color-gold: #8A6E40;
+  --color-gold-light: #C6A975;
+  --color-gold-hover: #735A32;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+}
+
+@keyframes veloraFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.velora-fade-in {
+  animation: veloraFadeIn 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.velora-delay-1 {
+  animation-delay: 100ms;
+}
+
+.velora-delay-2 {
+  animation-delay: 200ms;
+}
+
+.velora-delay-3 {
+  animation-delay: 300ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .velora-fade-in,
+  .velora-delay-1,
+  .velora-delay-2,
+  .velora-delay-3 {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}

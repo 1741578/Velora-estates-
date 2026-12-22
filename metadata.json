@@ -1,0 +1,6 @@
+{
+  "name": "VELORA ESTATES",
+  "description": "Luxury real estate advisory in Hyderabad, Telangana offering curated villas, premium apartments, and private property consultation. Discover Exceptional Living.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
